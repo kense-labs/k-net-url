@@ -1,0 +1,8 @@
+{
+  "scope": "HTTP(S) 地址的分解、重组、相对引用及点路径处理，保留查询串和片段。未实现 IDNA。",
+  "domain": "端口 0..15 与 65528..65543 验证合法范围及往返。",
+  "mutant": [
+    "        if n == 0 || n > 65535 { return empty, false; }",
+    "        if n == 0 || n >= 65535 { return empty, false; }"
+  ]
+}
